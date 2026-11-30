@@ -1,0 +1,3 @@
+# trained KNN models and run logs stay local
+*.bin
+*.csv
